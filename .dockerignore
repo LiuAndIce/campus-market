@@ -1,0 +1,12 @@
+.git
+runtime
+.venv
+**/__pycache__
+database/*.db*
+database/.session_secret
+database/*_data.sql
+static/uploads
+.env*
+*.tar.gz
+*.zip
+课程交付说明.md

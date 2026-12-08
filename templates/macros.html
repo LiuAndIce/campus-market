@@ -1,0 +1,2 @@
+{% macro post(action,label,csrf,kind='secondary') %}<form action="{{ action }}" method="post" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="{{ kind }}">{{ label }}</button></form>{% endmacro %}
+{% macro badge(state,labels) %}<span class="badge {{ state }}">{{ labels[state] }}</span>{% endmacro %}

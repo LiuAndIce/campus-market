@@ -1,0 +1,15 @@
+/runtime/
+/.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+.session_secret
+.env*
+*.tar.gz
+*.zip
+/static/uploads/
+/database/*_data.sql
+/启动平台.bat
+/运行测试.bat
+/课程交付说明.md
